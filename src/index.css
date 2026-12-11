@@ -1,0 +1,57 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/600.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  --color-page: #f3f5f7;
+  --color-surface: #ffffff;
+  --color-ink: #1f2c47;
+  --color-muted: #6b7280;
+  --color-subtle: #6e7283;
+  --color-line: #adb8cc;
+  --color-divider: #e5e7eb;
+  --color-link: #0074ad;
+  --color-primary: #d81b60;
+  --color-primary-soft: #fde7ef;
+  --color-hot: #b03000;
+  --color-hot-soft: #ffe8e0;
+  --color-closed: #4b5563;
+  --color-closed-soft: #e5e7eb;
+  --color-logo-1: #0074ad;
+  --color-logo-2: #2e7d32;
+  --color-logo-3: #7b1fa2;
+  --color-logo-4: #ad1457;
+  --color-logo-5: #c2410c;
+  --color-logo-6: #00796b;
+
+  --text-2xs: 0.8125rem;
+  --text-2xs--line-height: 1rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.375rem;
+  --text-md: 0.9375rem;
+  --text-md--line-height: 1.375rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.625rem;
+  --text-2xl: 1.375rem;
+  --text-2xl--line-height: 1.75rem;
+  --text-3xl: 1.75rem;
+  --text-3xl--line-height: 2.125rem;
+
+  --radius-control: 0.625rem;
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+  }
+}
+
+@utility focus-ring {
+  &:focus-visible {
+    outline: 2px solid var(--color-link);
+    outline-offset: 2px;
+  }
+}
